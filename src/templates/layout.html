@@ -11,10 +11,16 @@
     ul { list-style: none; padding: 0; }
     li { margin: 0.5rem 0; }
     article h1 { margin-bottom: 0.2rem; }
+    ul.post-list { list-style: none; padding: 0; }
+    ul.post-list li { margin: 0.8rem 0; padding-bottom: 0.8rem; border-bottom: 1px solid #eee; }
+    ul.post-list li:last-child { border-bottom: none; }
+    ul.post-list time { display: block; }
+    .excerpt { color: #666; margin: 0.2rem 0 0; font-size: 0.95em; }
+    .tagline { color: #666; }
   </style>
 </head>
 <body>
-  <nav><a href="/">Home</a></nav>
+  <nav><a href="/">首页</a> · <a href="/about.html">关于</a></nav>
   <main>{{content}}</main>
   <footer><p>&copy; 2026 Chao</p></footer>
 </body>
